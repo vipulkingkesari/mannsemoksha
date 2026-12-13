@@ -141,10 +141,173 @@
   .foot-note-inner .c{font-size:12.5px;color:#6E7587;}
   .foot-note-inner .d{font-size:12px;color:#5E6577;max-width:560px;line-height:1.5;}
 
+  /* TEAM */
+  .director{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:clamp(28px,5vw,64px);align-items:center;background:var(--card);border:1px solid #EBE1D1;border-radius:24px;padding:clamp(18px,3vw,28px);}
+  .portrait{position:relative;border-radius:18px;overflow:hidden;background:var(--blush);aspect-ratio:4/5;}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;}
+  .portrait{max-height:560px;}
+  .role{display:inline-block;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--blush);border-radius:999px;padding:6px 13px;}
+  .director h2{font-family:'Newsreader',serif;font-weight:400;font-size:clamp(32px,4vw,48px);line-height:1.1;margin:16px 0 18px;}
+  .director p{font-size:16px;line-height:1.75;color:var(--muted);margin:0 0 16px;max-width:560px;}
+  .director .quote-line{font-family:'Newsreader',serif;font-style:italic;font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--ink-soft);border-left:2px solid var(--accent-soft);padding-left:18px;margin:24px 0 28px;}
+  .healers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;}
+  .healer{background:var(--card);border:1px solid #EBE1D1;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s;}
+  .healer:hover{box-shadow:0 24px 48px -28px rgba(32,41,63,0.4);transform:translateY(-4px);}
+  .healer .portrait{border-radius:0;}
+  .healer-body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1;}
+  .healer h3{font-family:'Newsreader',serif;font-weight:500;font-size:26px;margin:12px 0 10px;}
+  .healer p{font-size:15px;line-height:1.7;color:var(--muted2);margin:0 0 20px;}
+  .healer .btn{margin-top:auto;align-self:flex-start;font-size:14px;padding:11px 20px;}
+  .team-strip{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:30px;}
+  .avatars{display:flex;}
+  .avatars img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--card);margin-left:-14px;box-shadow:0 8px 18px -10px rgba(32,41,63,.5);}
+  .avatars img:first-child{margin-left:0;}
+  @media (max-width:760px){ .director{grid-template-columns:1fr;} }
+
   /* FLOAT WHATSAPP */
   .wa-float{position:fixed;right:clamp(16px,3vw,30px);bottom:clamp(16px,3vw,30px);z-index:60;display:flex;align-items:center;gap:10px;
     background:var(--ink);color:var(--paper);text-decoration:none;font-size:14.5px;font-weight:600;padding:13px 20px;border-radius:999px;box-shadow:0 14px 34px -12px rgba(32,41,63,0.6);}
   .wa-float .pulse{width:9px;height:9px;border-radius:50%;background:#7FCF8E;box-shadow:0 0 0 4px rgba(127,207,142,0.25);}
+
+  /* ============ CRYSTAL SHOP ============ */
+  .cart-btn{position:relative;display:inline-flex;align-items:center;gap:8px;background:none;border:1px solid #C9BCA8;color:var(--ink);
+    font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:600;padding:9px 15px;border-radius:999px;cursor:pointer;}
+  .cart-btn svg{width:17px;height:17px;}
+  .cart-count{min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--accent);color:#fff;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center;}
+  .cart-count.zero{background:#D9CFC1;color:var(--ink-soft);}
+  @keyframes msBump{0%{transform:scale(1);}40%{transform:scale(1.25);}100%{transform:scale(1);}}
+  .cart-count.bump{animation:msBump .4s ease;}
+
+  .shop-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:30px;}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{background:var(--card);border:1px solid #E2D6C4;color:var(--ink-soft);font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;padding:8px 15px;border-radius:999px;cursor:pointer;}
+  .chip.active{background:var(--ink);border-color:var(--ink);color:var(--paper);}
+  .search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid #E2D6C4;border-radius:999px;padding:8px 16px;min-width:240px;}
+  .search input{border:none;background:none;outline:none;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--ink);width:100%;}
+  .shop-count{font-size:13.5px;color:var(--muted2);margin:-14px 0 22px;}
+
+  .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;}
+  .pcard{background:var(--card);border:1px solid #EBE1D1;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s;}
+  .pcard:hover{box-shadow:0 24px 48px -28px rgba(32,41,63,0.4);transform:translateY(-4px);}
+  .pimg{position:relative;aspect-ratio:4/3;background:var(--blush);display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;padding:0;width:100%;}
+  .pimg img{width:100%;height:100%;object-fit:cover;}
+  .gem{width:44%;aspect-ratio:1;border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;box-shadow:inset -10px -14px 24px rgba(0,0,0,0.16),inset 8px 10px 18px rgba(255,255,255,0.55),0 18px 30px -16px rgba(32,41,63,0.45);}
+  .pimg .card-tag{position:absolute;top:12px;left:12px;background:rgba(252,249,243,0.9);}
+  .pbody{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;}
+  .pbody h3{font-family:'Newsreader',serif;font-weight:500;font-size:20px;line-height:1.25;margin:0 0 6px;}
+  .pbody .sub{font-size:13px;color:var(--accent);font-weight:600;margin-bottom:10px;}
+  .pbody p{font-size:14px;line-height:1.6;color:var(--muted2);margin:0 0 14px;}
+  .price{font-family:'Newsreader',serif;font-size:22px;color:var(--ink);}
+  .price s{font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;color:var(--muted2);margin-left:8px;}
+  .price .off{display:inline-block;font-family:'Hanken Grotesk',sans-serif;font-size:11.5px;font-weight:700;color:var(--accent);background:var(--blush);border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle;}
+  .modal-info .position{font-family:'Newsreader',serif;font-style:italic;font-size:17px;line-height:1.5;color:var(--ink-soft);margin:14px 0 0;}
+  .spec{font-size:13px;line-height:1.6;color:var(--ink-soft);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;}
+  .spec strong{display:block;color:var(--ink);font-size:12px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:4px;}
+  .sum-row.save{color:var(--accent);font-weight:600;}
+  .price small{font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:var(--muted2);margin-left:4px;}
+  .vselect{width:100%;font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;color:var(--ink);background:var(--paper);border:1px solid #E2D6C4;border-radius:10px;padding:9px 10px;margin:10px 0 12px;}
+  .prow{display:flex;align-items:center;gap:10px;margin-top:auto;}
+  .qty{display:inline-flex;align-items:center;border:1px solid #E2D6C4;border-radius:999px;background:var(--paper);}
+  .qty button{width:32px;height:34px;border:none;background:none;font-size:17px;color:var(--ink);cursor:pointer;}
+  .qty span,.qty input{min-width:26px;width:30px;text-align:center;font-size:14px;font-weight:600;border:none;background:none;font-family:'Hanken Grotesk',sans-serif;color:var(--ink);}
+  .add-btn{flex:1;justify-content:center;font-size:14px;padding:10px 14px;}
+  .share-link{background:none;border:none;color:var(--muted2);font-family:'Hanken Grotesk',sans-serif;font-size:13px;cursor:pointer;padding:14px 0 0;text-decoration:underline;}
+  .details-link{background:none;border:none;color:var(--accent);font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;font-weight:600;cursor:pointer;padding:12px 0 0;text-align:left;}
+
+  /* overlays */
+  .overlay{position:fixed;inset:0;z-index:80;background:rgba(32,41,63,0.42);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .25s;}
+  .overlay.open{opacity:1;pointer-events:auto;}
+  .drawer{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(440px,100%);background:var(--paper);display:flex;flex-direction:column;
+    transform:translateX(102%);transition:transform .3s ease;box-shadow:-20px 0 60px -30px rgba(32,41,63,0.5);}
+  .drawer.open{transform:none;}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--line);}
+  .drawer-head h2{font-family:'Newsreader',serif;font-weight:400;font-size:26px;margin:0;}
+  .x-btn{width:36px;height:36px;border-radius:50%;border:1px solid #E2D6C4;background:var(--card);cursor:pointer;font-size:18px;color:var(--ink);}
+  .drawer-body{flex:1;overflow-y:auto;padding:8px 24px 20px;}
+  .drawer-foot{border-top:1px solid var(--line);padding:18px 24px 22px;background:var(--card);}
+  .citem{display:grid;grid-template-columns:58px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);}
+  .citem .thumb{width:58px;height:58px;border-radius:14px;background:var(--blush);display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  .citem .thumb img{width:100%;height:100%;object-fit:cover;}
+  .citem .thumb .gem{width:56%;}
+  .citem h4{font-family:'Newsreader',serif;font-weight:500;font-size:16.5px;margin:0 0 3px;}
+  .citem .v{font-size:12.5px;color:var(--muted2);margin-bottom:8px;}
+  .citem .lt{font-weight:600;font-size:14.5px;text-align:right;}
+  .citem .rm{display:block;background:none;border:none;color:var(--muted2);font-size:12px;cursor:pointer;padding:6px 0 0;margin-left:auto;text-decoration:underline;}
+  .citem .qty button{width:28px;height:28px;font-size:15px;}
+  .sum-row{display:flex;justify-content:space-between;font-size:14.5px;color:var(--ink-soft);margin-bottom:8px;}
+  .sum-row.total{font-size:18px;color:var(--ink);font-weight:700;margin:12px 0 6px;}
+  .sum-note{font-size:12.5px;color:var(--muted2);line-height:1.5;margin:0 0 14px;}
+  .wide{width:100%;justify-content:center;font-size:15px;padding:14px 20px;}
+  .empty{text-align:center;padding:60px 10px;color:var(--muted2);}
+  .empty .gem{width:70px;margin:0 auto 20px;background:radial-gradient(circle at 30% 30%,#fff,#F3E2DF 45%,#D8B7A6);}
+  .empty p{margin:0 0 20px;}
+
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;}
+  .field{display:flex;flex-direction:column;gap:6px;}
+  .field.full{grid-column:1 / -1;}
+  .field label{font-size:12.5px;font-weight:600;color:var(--ink-soft);letter-spacing:0.02em;}
+  .field input,.field textarea,.field select{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;color:var(--ink);background:var(--card);border:1px solid #E2D6C4;border-radius:10px;padding:10px 12px;outline:none;}
+  .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--accent);}
+  .field textarea{resize:vertical;min-height:64px;}
+  .field .err{font-size:12px;color:#A3473A;display:none;}
+  .field.invalid input,.field.invalid textarea{border-color:#C4675A;}
+  .field.invalid .err{display:block;}
+  .mini-sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--ink-soft);}
+  .mini-sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;}
+  .back-link{background:none;border:none;color:var(--accent);font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:600;cursor:pointer;padding:0;margin-bottom:6px;}
+  .done{text-align:center;padding:50px 6px;}
+  .done .tick{width:64px;height:64px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;color:var(--accent);font-size:30px;}
+  .done h3{font-family:'Newsreader',serif;font-weight:400;font-size:26px;margin:0 0 10px;}
+  .done p{color:var(--muted);line-height:1.65;margin:0 0 22px;font-size:15px;}
+
+  .modal{position:fixed;left:50%;top:50%;z-index:95;width:min(860px,calc(100% - 28px));max-height:calc(100vh - 40px);overflow-y:auto;background:var(--paper);border-radius:22px;
+    transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 40px 90px -40px rgba(32,41,63,0.6);}
+  .modal.open{opacity:1;pointer-events:auto;transform:translate(-50%,-50%);}
+  .modal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+  .modal-art{background:var(--blush);display:flex;align-items:center;justify-content:center;min-height:300px;position:relative;}
+  .modal-art img{width:100%;height:100%;object-fit:cover;}
+  .modal-art .gem{width:46%;}
+  .modal-art{flex-direction:column;aspect-ratio:1/1;min-height:0;align-self:start;position:sticky;top:0;}
+  .modal-art .main{flex:1;width:100%;display:flex;align-items:center;justify-content:center;}
+  .modal-art .main img{position:absolute;inset:0;}
+  .thumbs{position:absolute;left:14px;bottom:14px;display:flex;gap:8px;z-index:2;}
+  .thumbs button{width:56px;height:56px;border-radius:12px;overflow:hidden;border:2px solid rgba(252,249,243,0.9);padding:0;cursor:pointer;background:var(--blush);box-shadow:0 6px 16px -8px rgba(32,41,63,.5);}
+  .thumbs button.on{border-color:var(--accent);}
+  .thumbs img{width:100%;height:100%;object-fit:cover;position:static;}
+  .care p{margin:0 0 6px;}
+  .care p:last-child{margin:0;}
+  .modal-info{padding:30px 30px 28px;position:relative;}
+  .modal-info .x-btn{position:absolute;top:16px;right:16px;}
+  .modal-info .eyebrow{padding-right:44px;}
+  .modal-info h2{font-family:'Newsreader',serif;font-weight:400;font-size:32px;line-height:1.15;margin:10px 40px 6px 0;}
+  .modal-info .desc{font-size:15px;line-height:1.7;color:var(--muted);margin:12px 0 18px;}
+  .facts{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:14px;margin:0 0 18px;}
+  .facts dt{color:var(--muted2);}
+  .facts dd{margin:0;color:var(--ink);font-weight:500;}
+  .benefits{margin:0 0 20px;padding:0;list-style:none;}
+  .benefits li{position:relative;padding-left:18px;font-size:14px;line-height:1.6;color:var(--ink-soft);margin-bottom:4px;}
+  .benefits li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--accent);}
+  .care{font-size:13px;line-height:1.6;color:var(--muted2);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:18px;}
+
+  .toast{position:fixed;left:50%;bottom:28px;z-index:100;transform:translate(-50%,20px);opacity:0;pointer-events:none;transition:all .3s;
+    background:var(--ink);color:var(--paper);font-size:14px;padding:12px 18px;border-radius:999px;display:flex;align-items:center;gap:12px;box-shadow:0 14px 34px -12px rgba(32,41,63,0.6);}
+  .toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto;}
+  .toast button{background:none;border:none;color:var(--accent-soft);font-weight:700;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;font-size:14px;}
+
+  .shop-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:clamp(40px,6vw,64px);}
+  .shop-strip div{border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--muted2);line-height:1.6;}
+  .shop-strip strong{display:block;color:var(--ink);font-family:'Newsreader',serif;font-weight:500;font-size:18px;margin-bottom:4px;}
+
+  @media (max-width:560px){
+    .form-grid{grid-template-columns:1fr;}
+    .search{min-width:0;width:100%;}
+    .nav .btn-dark{display:none;}
+    .nav{flex-wrap:wrap;row-gap:8px;padding-top:10px;padding-bottom:8px;}
+    .brand-name{white-space:nowrap;font-size:20px;}
+    .nav-links{width:100%;justify-content:space-between;gap:2px;flex-wrap:nowrap;}
+    .nav-link{font-size:14px;padding:6px 4px;}
+    .cart-btn{padding:7px 12px;font-size:13.5px;}
+  }
 </style>
 </head>
 <body>
@@ -158,8 +321,14 @@
     <div class="nav-links">
       <button class="nav-link active" data-go="home" data-nav="home">Home</button>
       <button class="nav-link" data-go="services" data-nav="services">Services</button>
+      <button class="nav-link" data-go="crystals" data-nav="crystals">Crystals</button>
+      <button class="nav-link" data-go="team" data-nav="team">Team</button>
       <button class="nav-link" data-go="about" data-nav="about">About</button>
-      <a class="btn btn-dark" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book a Session</a>
+      <button class="cart-btn" data-open-cart aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        Cart <span class="cart-count zero" id="cart-count">0</span>
+      </button>
+      <a class="btn btn-dark" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book a Session</a>
     </div>
   </nav>
 
@@ -172,7 +341,7 @@
         <h1>A calm space to heal the mind and free the spirit.</h1>
         <p>Mann se Moksha brings together expert psychology, clinical hypnotherapy and spiritual healing — guiding you gently from inner turmoil toward lasting peace, clarity and wholeness.</p>
         <div class="cta-row">
-          <a class="btn btn-dark" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book on WhatsApp <span>→</span></a>
+          <a class="btn btn-dark" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book on WhatsApp <span>→</span></a>
           <button class="btn btn-ghost" data-go="services">Explore Services</button>
         </div>
       </div>
@@ -214,10 +383,21 @@
       </div>
     </section>
 
+    <section class="wrap section-pad" style="padding-bottom:0;">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Crystal shop</div>
+          <h2 id="home-shop-title">Healing crystals, cleansed and chosen with intention.</h2>
+        </div>
+        <button class="link-accent" data-go="crystals">Shop all crystals →</button>
+      </div>
+      <div class="pgrid" id="featured-crystals"></div>
+    </section>
+
     <section class="quote">
       <div class="mark">&ldquo;</div>
       <p>When the mind is at peace, freedom is no longer something you reach for — it is simply who you are.</p>
-      <a class="btn btn-accent" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20begin%20my%20healing%20journey." target="_blank" rel="noopener">Begin your journey →</a>
+      <a class="btn btn-accent" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20begin%20my%20healing%20journey." target="_blank" rel="noopener">Begin your journey →</a>
     </section>
   </div>
 
@@ -235,7 +415,32 @@
       <div class="cta-band-inner">
         <h2>Not sure which therapy is right for you?</h2>
         <p>Reach out for a warm, no-pressure conversation. We'll listen, and help you find the gentlest place to begin.</p>
-        <a class="btn btn-accent" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20help%20choosing%20the%20right%20therapy." target="_blank" rel="noopener">Talk to us on WhatsApp →</a>
+        <a class="btn btn-accent" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20help%20choosing%20the%20right%20therapy." target="_blank" rel="noopener">Talk to us on WhatsApp →</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ CRYSTALS SHOP ============ -->
+  <div class="page" id="page-crystals">
+    <section class="page-head">
+      <div class="eyebrow" id="shop-eyebrow">Healing crystals</div>
+      <h1 id="shop-title">Crystals chosen with intention, cleansed with care.</h1>
+      <p id="shop-intro">Each crystal is hand-picked and energetically cleansed before it reaches you. Add what calls to you, then send your order to us on WhatsApp — we'll confirm availability, shipping and payment there.</p>
+    </section>
+    <section class="wrap" style="padding:0 clamp(20px,6vw,64px) clamp(60px,9vw,110px);">
+      <div class="shop-tools">
+        <div class="chips" id="shop-chips"></div>
+        <label class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9C8F7C" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="shop-search" placeholder="Search crystals, chakras, intentions…" aria-label="Search crystals">
+        </label>
+      </div>
+      <div class="shop-count" id="shop-count"></div>
+      <div class="pgrid" id="product-grid"></div>
+      <div class="shop-strip" id="shop-strip">
+        <div><strong>Cleansed &amp; charged</strong>Every crystal is cleansed and energised before dispatch.</div>
+        <div><strong>Order on WhatsApp</strong>Your cart is sent to us as a message — no sign-up, no online payment needed.</div>
+        <div><strong>Natural variations</strong>Each stone is unique; colour, shape and size may vary slightly from photos.</div>
       </div>
     </section>
   </div>
@@ -264,10 +469,46 @@
         </div>
       </div>
     </section>
+    <section class="wrap section-pad" style="text-align:center;padding-bottom:0;">
+      <div class="eyebrow">The people behind Mann se Moksha</div>
+      <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);margin:14px 0 0;">Meet the team who will walk beside you.</h2>
+      <div class="team-strip">
+        <div class="avatars" id="about-avatars"></div>
+        <button class="btn btn-ghost" data-go="team" style="font-size:15px;padding:13px 24px;">Meet our team →</button>
+      </div>
+    </section>
     <section class="cta-band">
       <div class="cta-band-inner" style="color:var(--ink);">
         <h2 style="color:var(--ink);">Ready when you are.</h2>
-        <a class="btn btn-dark" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener" style="font-size:15.5px;padding:15px 30px;">Book a session →</a>
+        <a class="btn btn-dark" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener" style="font-size:15.5px;padding:15px 30px;">Book a session →</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ TEAM ============ -->
+  <div class="page" id="page-team">
+    <section class="page-head">
+      <div class="eyebrow">Our team</div>
+      <h1>The caring hearts behind Mann se Moksha.</h1>
+      <p>A small, dedicated team holding a safe, confidential space for your healing — guided by our director and supported by experienced healers.</p>
+    </section>
+    <section class="wrap" style="padding:0 clamp(20px,6vw,64px);">
+      <div id="team-director"></div>
+    </section>
+    <section class="wrap section-pad">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Our healers</div>
+          <h2>Gentle guides for your healing journey.</h2>
+        </div>
+      </div>
+      <div class="healers" id="team-healers"></div>
+    </section>
+    <section class="dark cta-band">
+      <div class="cta-band-inner">
+        <h2>Not sure who to speak with?</h2>
+        <p>Message us and we'll help you find the right person and the right therapy for where you are today.</p>
+        <a class="btn btn-accent" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20help%20choosing%20the%20right%20healer." target="_blank" rel="noopener">Talk to us on WhatsApp →</a>
       </div>
     </section>
   </div>
@@ -289,14 +530,16 @@
         <div class="links">
           <button data-go="home">Home</button>
           <button data-go="services">Services</button>
+          <button data-go="crystals">Crystal Shop</button>
+          <button data-go="team">Our Team</button>
           <button data-go="about">About</button>
         </div>
       </div>
       <div class="foot-col">
         <div class="h">Get in touch</div>
         <div class="links">
-          <a class="strong" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp us →</a>
-          <a href="tel:+919464966069">+91 94649 66069</a>
+          <a class="strong" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp us →</a>
+          <a href="tel:+918264356398">+91 82643 56398</a>
           <a href="mailto:mannsemokhsa@gmail.com">mannsemokhsa@gmail.com</a>
         </div>
       </div>
@@ -316,12 +559,29 @@
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/919464966069?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <a class="wa-float" href="https://wa.me/918264356398?text=Hi%20Mann%20se%20Moksha%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <span class="pulse"></span>Chat with us
   </a>
 
+  <!-- CART / CHECKOUT DRAWER -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Your cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="drawer-title">Your cart</h2>
+      <button class="x-btn" data-close aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+    <div class="drawer-foot" id="drawer-foot"></div>
+  </aside>
+
+  <!-- PRODUCT DETAILS -->
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+  <div class="toast" id="toast"><span id="toast-msg"></span><button data-open-cart>View cart</button></div>
+
+<script src="crystals-data.js"></script>
 <script>
-  var WA = "https://wa.me/919464966069";
+  var WA = "https://wa.me/918264356398";
   function waLink(message){ return WA + "?text=" + encodeURIComponent(message); }
   var services = [
     {num:"01",tag:"Psychological",name:"Stress Management & Anxiety Reduction",desc:"Gentle, evidence-informed hypnotherapy to quiet a racing mind, ease physical tension, and restore a steady sense of calm and control."},
@@ -346,19 +606,459 @@
   document.getElementById('featured-cards').innerHTML = services.slice(0,6).map(function(s){return cardHTML(s,false);}).join('');
   document.getElementById('all-cards').innerHTML = services.map(function(s){return cardHTML(s,true);}).join('');
 
+  var PAGES = ['home','services','crystals','team','about'];
+
+  /* ---------- TEAM ----------
+     To update the team, edit this list. Photos live in assets/team/ (portrait, 4:5). */
+  var TEAM = [
+    {name:'Shiv Rai', role:'Director', lead:true, img:'assets/team/shiv-rai.jpg',
+      bio:['Shiv leads Mann se Moksha, bringing our psychologists, clinical hypnotherapists and spiritual healers together under one caring roof.',
+           'He oversees how every client is welcomed and supported — making sure each person is met with complete confidentiality, warmth, and a healing path that truly fits them.'],
+      quote:'Our purpose is simple: to help every person who comes to us find balance within, and freedom beyond.'},
+    {name:'Shelly Jain', role:'Healer', img:'assets/team/shelly-jain.jpg',
+      bio:'Shelly offers gentle, heart-centred healing sessions, holding a calm and safe space for you to release what weighs on you and reconnect with your inner peace.'},
+    {name:'Uma Jain', role:'Healer', img:'assets/team/uma-jain.jpg',
+      bio:'Uma brings warmth and intuitive guidance to her healing work, helping you gain clarity on what you are facing and move forward with renewed confidence.'}
+  ];
+  (function(){
+    function e(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+    function first(n){ return n.split(' ')[0]; }
+    var lead = TEAM.filter(function(m){ return m.lead; })[0], healers = TEAM.filter(function(m){ return !m.lead; });
+    if(lead){
+      document.getElementById('team-director').innerHTML = '<article class="director">'
+        + '<div class="portrait"><img src="'+e(lead.img)+'" alt="'+e(lead.name)+', '+e(lead.role)+' of Mann se Moksha"></div>'
+        + '<div><span class="role">'+e(lead.role)+'</span><h2>'+e(lead.name)+'</h2>'
+        + [].concat(lead.bio).map(function(p){ return '<p>'+e(p)+'</p>'; }).join('')
+        + (lead.quote ? '<p class="quote-line">“'+e(lead.quote)+'”</p>' : '')
+        + '<a class="btn btn-dark" style="font-size:15px;padding:14px 26px;" target="_blank" rel="noopener" href="'+waLink('Hi '+first(lead.name)+', I\'d like to connect with Mann se Moksha.')+'">Connect with '+e(first(lead.name))+' →</a>'
+        + '</div></article>';
+    }
+    document.getElementById('team-healers').innerHTML = healers.map(function(m){
+      return '<article class="healer"><div class="portrait"><img src="'+e(m.img)+'" alt="'+e(m.name)+', '+e(m.role)+' at Mann se Moksha" loading="lazy"></div>'
+        + '<div class="healer-body"><span class="role" style="align-self:flex-start;">'+e(m.role)+'</span><h3>'+e(m.name)+'</h3><p>'+e(m.bio)+'</p>'
+        + '<a class="btn btn-dark" target="_blank" rel="noopener" href="'+waLink('Hi Mann se Moksha, I\'d like to book a healing session with '+m.name+'.')+'">Book with '+e(first(m.name))+' →</a></div></article>';
+    }).join('');
+    document.getElementById('about-avatars').innerHTML = TEAM.map(function(m){ return '<img src="'+e(m.img)+'" alt="'+e(m.name)+'" title="'+e(m.name)+' — '+e(m.role)+'">'; }).join('');
+  })();
   function go(page){
+    if(PAGES.indexOf(page) < 0) page = 'home';
     var pages = document.querySelectorAll('.page');
     for(var i=0;i<pages.length;i++){ pages[i].classList.toggle('active', pages[i].id === 'page-'+page); }
     var navs = document.querySelectorAll('[data-nav]');
     for(var j=0;j<navs.length;j++){ navs[j].classList.toggle('active', navs[j].getAttribute('data-nav') === page); }
+    if(history.replaceState) history.replaceState(null, '', page === 'home' ? location.pathname : '#'+page);
     window.scrollTo({top:0,behavior:'smooth'});
   }
   document.addEventListener('click', function(e){
     var t = e.target.closest ? e.target.closest('[data-go]') : null;
-    if(t){ e.preventDefault(); go(t.getAttribute('data-go')); }
+    if(t){ e.preventDefault(); closeAll(); go(t.getAttribute('data-go')); }
   });
 
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* =====================================================================
+     CRYSTAL SHOP
+     The catalogue, prices, categories and shop texts live in crystals-data.js.
+     Edit them with admin.html, then upload the new crystals-data.js.
+     ===================================================================== */
+  var SHOP_DATA = window.SHOP_DATA || {settings:{}, categories:[], crystals:[]};
+  var PREVIEW = /[?&]preview=1/.test(location.search);
+  if(PREVIEW){
+    try{ var draft = JSON.parse(localStorage.getItem('msm_admin_draft')); if(draft && draft.crystals) SHOP_DATA = draft; }catch(e){}
+    var pb = document.createElement('div');
+    pb.textContent = 'Preview of your unsaved admin changes — customers will not see these until you upload the new crystals-data.js';
+    pb.style.cssText = 'position:relative;z-index:70;background:var(--accent);color:#fff;text-align:center;font-size:13.5px;font-weight:600;padding:9px 16px;';
+    document.body.insertBefore(pb, document.body.firstChild);
+  }
+  var SHOP = {currency:'₹', shippingFee:null, freeAbove:null, whatsapp:'918264356398', paymentOptions:['UPI'], featured:[], highlights:[]};
+  for(var sk in (SHOP_DATA.settings||{})){ if(SHOP_DATA.settings[sk] !== undefined && SHOP_DATA.settings[sk] !== '') SHOP[sk] = SHOP_DATA.settings[sk]; }
+  if(!SHOP.paymentOptions || !SHOP.paymentOptions.length) SHOP.paymentOptions = ['To be discussed on WhatsApp'];
+  var ORDER_WA = 'https://wa.me/' + String(SHOP.whatsapp).replace(/D/g,'');
+  var FILTERS = [{id:'all', label:'All'}].concat(SHOP_DATA.categories || []);
+  var CRYSTALS = (SHOP_DATA.crystals || []).filter(function(c){ return !c.hidden && c.variants && c.variants.length && c.variants.every(function(v){ return Number(v.price) > 0; }); });
+  CRYSTALS.forEach(function(c){
+    ['name','sub','chakra','zodiac','element','desc','use','care','img','badge','positioning','specs','seo','origin','weight'].forEach(function(k){ if(c[k] == null) c[k] = ''; });
+    if(!Array.isArray(c.gallery)) c.gallery = [];
+    if(!c.tags) c.tags = []; if(!c.benefits) c.benefits = [];
+    c.variants.forEach(function(v){ v.price = Number(v.price) || 0; v.mrp = Number(v.mrp) || 0; });
+  });
+
+  // shop texts from the admin settings
+  function setText(id, val){ var el = document.getElementById(id); if(el && val) el.textContent = val; }
+  setText('shop-eyebrow', SHOP.shopEyebrow); setText('shop-title', SHOP.shopTitle); setText('shop-intro', SHOP.shopIntro); setText('home-shop-title', SHOP.homeTitle);
+  if(SHOP.highlights && SHOP.highlights.length){
+    document.getElementById('shop-strip').innerHTML = SHOP.highlights.map(function(h){ return '<div><strong>'+esc(h.title)+'</strong>'+esc(h.text)+'</div>'; }).join('');
+  }
+
+  /* ---------- helpers ---------- */
+  function money(n){ return SHOP.currency + Number(n).toLocaleString('en-IN'); }
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function byId(id){ for(var i=0;i<CRYSTALS.length;i++){ if(CRYSTALS[i].id===id) return CRYSTALS[i]; } return null; }
+  function priceHTML(v){
+    var h = money(v.price);
+    if(v.mrp > v.price) h += '<s>'+money(v.mrp)+'</s><span class="off">'+Math.round((1 - v.price / v.mrp) * 100)+'% off</span>';
+    return h;
+  }
+  function minPrice(p){ return Math.min.apply(null, p.variants.map(function(v){return v.price;})); }
+  function gemStyle(p){ var c = p.colors || ['#fff','#F3E2DF','#D8B7A6']; return 'background:radial-gradient(circle at 32% 28%,'+c[0]+' 0%,'+c[1]+' 52%,'+c[2]+' 100%);'; }
+  function artHTML(p){ return p.img ? '<img src="'+esc(p.img)+'" alt="'+esc(p.name)+'" loading="lazy">' : '<span class="gem" style="'+gemStyle(p)+'"></span>'; }
+  function store(key, val){ try{ if(val===undefined) return JSON.parse(localStorage.getItem(key)); localStorage.setItem(key, JSON.stringify(val)); }catch(e){ return null; } }
+
+  /* ---------- catalogue ---------- */
+  var shopFilter = 'all', shopQuery = '';
+  var chipsEl = document.getElementById('shop-chips');
+  chipsEl.innerHTML = FILTERS.filter(function(f){ return f.id === 'all' || CRYSTALS.some(function(c){ return c.tags.indexOf(f.id) >= 0; }); }).map(function(f){ return '<button class="chip'+(f.id==='all'?' active':'')+'" data-filter="'+f.id+'">'+f.label+'</button>'; }).join('');
+
+  function productCard(p){
+    var soldOut = p.inStock === false;
+    var opts = p.variants.map(function(v,i){ return '<option value="'+i+'">'+esc(v.label)+' — '+money(v.price)+'</option>'; }).join('');
+    return '<article class="pcard" data-pid="'+p.id+'">'
+      + '<button class="pimg" data-details="'+p.id+'" aria-label="View details of '+esc(p.name)+'">'+artHTML(p)+((p.badge || p.chakra) ? '<span class="card-tag">'+esc(p.badge || p.chakra.split(',')[0])+'</span>' : '')+'</button>'
+      + '<div class="pbody">'
+      +   '<h3>'+esc(p.name)+'</h3><div class="sub">'+esc(p.sub)+'</div>'
+      +   '<div class="price" data-price>'+priceHTML(p.variants[0])+'</div>'
+      +   (p.variants.length>1 ? '<select class="vselect" data-variant aria-label="Choose size or form">'+opts+'</select>' : '<div class="vselect" style="border-style:dashed;" data-variant-fixed>'+esc(p.variants[0].label)+'</div>')
+      +   '<div class="prow">'
+      +     '<div class="qty"><button data-qminus aria-label="Decrease">−</button><span data-q>1</span><button data-qplus aria-label="Increase">+</button></div>'
+      +     (soldOut ? '<button class="btn btn-ghost add-btn" disabled>Sold out</button>' : '<button class="btn btn-dark add-btn" data-add>Add to cart</button>')
+      +   '</div>'
+      +   '<button class="details-link" data-details="'+p.id+'">View details →</button>'
+      + '</div></article>';
+  }
+
+  function renderShop(){
+    var q = shopQuery.trim().toLowerCase();
+    var list = CRYSTALS.filter(function(p){
+      if(shopFilter !== 'all' && p.tags.indexOf(shopFilter) < 0) return false;
+      if(!q) return true;
+      return [p.name,p.sub,p.chakra,p.zodiac,p.desc,p.positioning,p.specs,p.benefits.join(' ')].join(' ').toLowerCase().indexOf(q) >= 0;
+    });
+    document.getElementById('product-grid').innerHTML = list.length ? list.map(productCard).join('')
+      : '<div class="empty" style="grid-column:1/-1;"><span class="gem" style="display:block;"></span><p>No crystals match your search.</p></div>';
+    document.getElementById('shop-count').textContent = list.length + (list.length===1?' product':' products');
+  }
+  renderShop();
+  var featuredList = (SHOP.featured || []).map(byId).filter(Boolean);
+  if(!featuredList.length) featuredList = CRYSTALS.slice(0,4);
+  document.getElementById('featured-crystals').innerHTML = featuredList.map(productCard).join('');
+  if(!featuredList.length) document.getElementById('featured-crystals').parentNode.style.display = 'none';
+
+  chipsEl.addEventListener('click', function(e){
+    var b = e.target.closest('[data-filter]'); if(!b) return;
+    shopFilter = b.getAttribute('data-filter');
+    var all = chipsEl.querySelectorAll('.chip');
+    for(var i=0;i<all.length;i++) all[i].classList.toggle('active', all[i]===b);
+    renderShop();
+  });
+  document.getElementById('shop-search').addEventListener('input', function(e){ shopQuery = e.target.value; renderShop(); });
+
+  // card interactions: variant change, qty, add
+  function onVariantChange(e){
+    if(!e.target.matches('[data-variant]')) return;
+    var card = e.target.closest('.pcard'), p = byId(card.getAttribute('data-pid'));
+    card.querySelector('[data-price]').innerHTML = priceHTML(p.variants[+e.target.value]);
+  }
+  document.getElementById('product-grid').addEventListener('change', onVariantChange);
+  document.getElementById('featured-crystals').addEventListener('change', onVariantChange);
+  bindQtyAndAdd(document.getElementById('featured-crystals'));
+  function bindQtyAndAdd(root){
+    root.addEventListener('click', function(e){
+      var box = e.target.closest('[data-pid]'); if(!box) return;
+      var qEl = box.querySelector('[data-q]');
+      if(e.target.closest('[data-qminus]')){ qEl.textContent = Math.max(1, +qEl.textContent - 1); }
+      else if(e.target.closest('[data-qplus]')){ qEl.textContent = Math.min(99, +qEl.textContent + 1); }
+      else if(e.target.closest('[data-add]')){
+        var sel = box.querySelector('[data-variant]');
+        addToCart(box.getAttribute('data-pid'), sel ? +sel.value : 0, +qEl.textContent);
+        qEl.textContent = 1;
+      }
+    });
+  }
+  bindQtyAndAdd(document.getElementById('product-grid'));
+
+  /* ---------- details modal ---------- */
+  var modal = document.getElementById('product-modal');
+  function openDetails(id){
+    var p = byId(id); if(!p) return;
+    var opts = p.variants.map(function(v,i){ return '<option value="'+i+'">'+esc(v.label)+' — '+money(v.price)+'</option>'; }).join('');
+    modal.innerHTML = '<div class="modal-grid" data-pid="'+p.id+'">'
+      + '<div class="modal-art"><div class="main">'+artHTML(p)+'</div>'
+      +   (p.img && p.gallery.length ? '<div class="thumbs">'+[p.img].concat(p.gallery).map(function(src, i){ return '<button data-photo="'+esc(src)+'"'+(i===0?' class="on"':'')+' aria-label="Photo '+(i+1)+'"><img src="'+esc(src)+'" alt=""></button>'; }).join('')+'</div>' : '')
+      + '</div>'
+      + '<div class="modal-info"><button class="x-btn" data-close aria-label="Close">×</button>'
+      +   '<div class="eyebrow">'+esc(p.sub)+'</div><h2>'+esc(p.name)+'</h2>'
+      +   '<div class="price" data-price>'+priceHTML(p.variants[0])+'</div>'
+      +   (p.positioning ? '<p class="position">'+esc(p.positioning)+'</p>' : '')
+      +   '<p class="desc">'+esc(p.desc)+'</p>'
+      +   '<dl class="facts">'+[['Origin',p.origin],['Approx. weight',p.weight],['Chakra',p.chakra],['Zodiac',p.zodiac],['Element',p.element]].filter(function(r){return r[1];}).map(function(r){ return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>'; }).join('')+'</dl>'
+      +   (p.benefits.length ? '<ul class="benefits">'+p.benefits.map(function(b){return '<li>'+esc(b)+'</li>';}).join('')+'</ul>' : '')
+      +   (p.specs ? '<div class="spec"><strong>Bead &amp; sizing</strong>'+esc(p.specs)+'</div>' : '')
+      +   (SHOP.included ? '<div class="spec"><strong>What’s included</strong>'+esc(SHOP.included)+'</div>' : '')
+      +   ((p.use || p.care) ? '<div class="care">'+(p.use ? '<p><strong style="color:var(--ink);">Where to keep · </strong>'+esc(p.use)+'</p>' : '')+(p.care ? '<p><strong style="color:var(--ink);">Care · </strong>'+esc(p.care)+'</p>' : '')+'</div>' : '')
+      +   (p.variants.length>1 ? '<select class="vselect" data-variant aria-label="Choose size or form">'+opts+'</select>' : '<div class="vselect" style="border-style:dashed;">'+esc(p.variants[0].label)+'</div>')
+      +   '<div class="prow"><div class="qty"><button data-qminus aria-label="Decrease">−</button><span data-q>1</span><button data-qplus aria-label="Increase">+</button></div>'
+      +   (p.inStock===false ? '<button class="btn btn-ghost add-btn" disabled>Sold out</button>' : '<button class="btn btn-dark add-btn" data-add>Add to cart</button>')+'</div>'
+      + '</div></div>';
+    var sel = modal.querySelector('[data-variant]');
+    if(sel) sel.addEventListener('change', function(){ modal.querySelector('[data-price]').innerHTML = priceHTML(p.variants[+sel.value]); });
+    modal.querySelector('.modal-info').insertAdjacentHTML('beforeend', '<button class="share-link" data-share="'+p.id+'">Copy link to this bracelet</button>');
+    setProductMeta(p);
+    modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
+    overlay.classList.add('open');
+  }
+  bindQtyAndAdd(modal);
+  modal.addEventListener('click', function(e){
+    var b = e.target.closest('[data-photo]'); if(!b) return;
+    modal.querySelector('.modal-art .main').innerHTML = '<img src="'+esc(b.getAttribute('data-photo'))+'" alt="">';
+    [].forEach.call(modal.querySelectorAll('.thumbs button'), function(x){ x.classList.toggle('on', x === b); });
+  });
+
+  /* ---------- cart state ---------- */
+  var cart = (store('msm_cart') || []).filter(function(it){ var p = byId(it.id); return p && p.variants[it.v]; });
+  function saveCart(){ store('msm_cart', cart); updateBadge(); }
+  function cartLines(){
+    return cart.map(function(it){ var p = byId(it.id), v = p.variants[it.v]; return {item:it, p:p, v:v, total:v.price*it.q}; });
+  }
+  function totals(){
+    var lines = cartLines(), sub = 0, count = 0, save = 0;
+    lines.forEach(function(l){ sub += l.total; count += l.item.q; if(l.v.mrp > l.v.price) save += (l.v.mrp - l.v.price) * l.item.q; });
+    var ship = null;
+    if(typeof SHOP.shippingFee === 'number') ship = (SHOP.freeAbove && sub >= SHOP.freeAbove) ? 0 : SHOP.shippingFee;
+    return {lines:lines, sub:sub, count:count, save:save, ship:ship, total: sub + (ship||0)};
+  }
+  function addToCart(id, v, q){
+    var p = byId(id); if(!p) return;
+    var found = null;
+    cart.forEach(function(it){ if(it.id===id && it.v===v) found = it; });
+    if(found) found.q = Math.min(99, found.q + q); else cart.push({id:id, v:v, q:q});
+    saveCart();
+    var badge = document.getElementById('cart-count');
+    badge.classList.remove('bump'); void badge.offsetWidth; badge.classList.add('bump');
+    toast(q+' × '+p.name+' added to your cart');
+    if(drawer.classList.contains('open')) renderCart();
+  }
+  function updateBadge(){
+    var n = totals().count, b = document.getElementById('cart-count');
+    b.textContent = n; b.classList.toggle('zero', n===0);
+  }
+  updateBadge();
+
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    t.classList.add('show'); clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2800);
+  }
+
+  /* ---------- drawer: cart → checkout → done ---------- */
+  var drawer = document.getElementById('cart-drawer'), overlay = document.getElementById('overlay');
+  var dBody = document.getElementById('drawer-body'), dFoot = document.getElementById('drawer-foot'), dTitle = document.getElementById('drawer-title');
+
+  function openCart(){ closeModal(); renderCart(); drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false'); overlay.classList.add('open'); document.getElementById('toast').classList.remove('show'); }
+  function closeModal(){
+    if(!modal.classList.contains('open')) return;
+    modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
+    setProductMeta(null);
+  }
+
+  /* ---------- SEO: page title/description per product, shareable links, structured data ---------- */
+  var BASE_TITLE = document.title, metaDesc = document.querySelector('meta[name="description"]'), BASE_DESC = metaDesc.getAttribute('content');
+  function setProductMeta(p){
+    document.title = p ? p.name + ' — ' + p.sub + ' | Mann se Moksha' : BASE_TITLE;
+    metaDesc.setAttribute('content', p ? (p.seo || p.desc) : BASE_DESC);
+    if(history.replaceState && !PREVIEW) history.replaceState(null, '', p ? '#crystals/' + p.id : (document.getElementById('page-crystals').classList.contains('active') ? '#crystals' : location.hash));
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-share]'); if(!b) return;
+    var url = location.href.split('#')[0].split('?')[0] + '#crystals/' + b.getAttribute('data-share');
+    function done(){ b.textContent = 'Link copied ✓'; setTimeout(function(){ b.textContent = 'Copy link to this bracelet'; }, 2000); }
+    if(navigator.clipboard) navigator.clipboard.writeText(url).then(done, function(){ prompt('Copy this link:', url); });
+    else prompt('Copy this link:', url);
+  });
+  (function(){
+    if(SHOP.currency !== '₹' || !CRYSTALS.length) return;
+    var origin = location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, '');
+    var items = CRYSTALS.map(function(p, i){
+      var prices = p.variants.map(function(v){ return v.price; });
+      var lo = Math.min.apply(null, prices), hi = Math.max.apply(null, prices);
+      var prod = {'@type':'Product', name: p.name + ' — ' + p.sub, description: p.seo || p.desc, sku: p.id,
+        brand: {'@type':'Brand', name:'Mann se Moksha'}, url: origin + '#crystals/' + p.id,
+        offers: {'@type':'AggregateOffer', priceCurrency:'INR', lowPrice: lo, highPrice: hi, offerCount: p.variants.length,
+          availability: p.inStock === false ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock'}};
+      var imgs = [p.img].concat(p.gallery).filter(function(x){ return x && x.indexOf('data:') !== 0; }).map(function(x){ return origin + x; });
+      if(imgs.length) prod.image = imgs;
+      return {'@type':'ListItem', position: i + 1, item: prod};
+    });
+    var ld = document.createElement('script'); ld.type = 'application/ld+json';
+    ld.textContent = JSON.stringify({'@context':'https://schema.org', '@type':'ItemList', name:'Healing crystal bracelets', itemListElement: items});
+    document.head.appendChild(ld);
+  })();
+  function closeAll(){ closeModal(); drawer.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); overlay.classList.remove('open'); }
+
+  function summaryRows(t){
+    return '<div class="sum-row"><span>Subtotal ('+t.count+' item'+(t.count===1?'':'s')+')</span><span>'+money(t.sub)+'</span></div>'
+      + (t.save ? '<div class="sum-row save"><span>You save (vs MRP)</span><span>'+money(t.save)+'</span></div>' : '')
+      + '<div class="sum-row"><span>Shipping</span><span>'+(t.ship===null ? 'Confirmed on WhatsApp' : (t.ship===0 ? 'Free' : money(t.ship)))+'</span></div>'
+      + '<div class="sum-row total"><span>Total</span><span>'+money(t.total)+'</span></div>';
+  }
+
+  function renderCart(){
+    dTitle.textContent = 'Your cart';
+    var t = totals();
+    if(!t.lines.length){
+      dBody.innerHTML = '<div class="empty"><span class="gem" style="display:block;"></span><p>Your cart is empty.</p><button class="btn btn-dark" data-go="crystals" style="padding:12px 22px;font-size:14.5px;">Browse crystals →</button></div>';
+      dFoot.innerHTML = ''; dFoot.style.display = 'none'; return;
+    }
+    dFoot.style.display = '';
+    dBody.innerHTML = t.lines.map(function(l, i){
+      return '<div class="citem" data-idx="'+i+'">'
+        + '<div class="thumb">'+artHTML(l.p)+'</div>'
+        + '<div><h4>'+esc(l.p.name)+'</h4><div class="v">'+esc(l.v.label)+' · '+money(l.v.price)+' each</div>'
+        +   '<div class="qty"><button data-cminus aria-label="Decrease">−</button><span>'+l.item.q+'</span><button data-cplus aria-label="Increase">+</button></div></div>'
+        + '<div><div class="lt">'+money(l.total)+'</div><button class="rm" data-crm>Remove</button></div>'
+        + '</div>';
+    }).join('');
+    dFoot.innerHTML = summaryRows(t)
+      + (SHOP.shippingNote ? '<p class="sum-note">'+esc(SHOP.shippingNote)+'</p>' : '')
+      + '<button class="btn btn-dark wide" data-checkout>Proceed to checkout →</button>';
+  }
+
+  dBody.addEventListener('click', function(e){
+    var row = e.target.closest('.citem'); if(!row) return;
+    var it = cart[+row.getAttribute('data-idx')]; if(!it) return;
+    if(e.target.closest('[data-cplus]')) it.q = Math.min(99, it.q + 1);
+    else if(e.target.closest('[data-cminus]')){ it.q -= 1; if(it.q < 1) cart.splice(cart.indexOf(it),1); }
+    else if(e.target.closest('[data-crm]')) cart.splice(cart.indexOf(it),1);
+    else return;
+    saveCart(); renderCart();
+  });
+
+  var FIELDS = [
+    {id:'name', label:'Full name', req:true, full:true, auto:'name'},
+    {id:'phone', label:'Phone / WhatsApp number', req:true, type:'tel', auto:'tel', check:function(v){ return /^[+\d][\d\s-]{9,15}$/.test(v) || 'Please enter a valid phone number'; }},
+    {id:'email', label:'Email (optional)', type:'email', auto:'email'},
+    {id:'address', label:'Delivery address (house no., street, area)', req:true, full:true, area:true, auto:'street-address'},
+    {id:'city', label:'City', req:true, auto:'address-level2'},
+    {id:'state', label:'State', req:true, auto:'address-level1'},
+    {id:'pincode', label:'Pincode', req:true, auto:'postal-code', check:function(v){ return /^\d{6}$/.test(v) || 'Pincode should be 6 digits'; }},
+    {id:'payment', label:'Preferred payment', select:SHOP.paymentOptions},
+    {id:'notes', label:'Order notes (optional) — wrist size, gift message, intention…', full:true, area:true}
+  ];
+
+  function renderCheckout(){
+    dTitle.textContent = 'Checkout';
+    var saved = store('msm_customer') || {};
+    var t = totals();
+    dBody.innerHTML = '<button class="back-link" data-back>← Back to cart</button>'
+      + '<div class="mini-sum">'+t.lines.map(function(l){ return '<div><span>'+l.item.q+' × '+esc(l.p.name)+' <span style="color:var(--muted2);">('+esc(l.v.label)+')</span></span><span>'+money(l.total)+'</span></div>'; }).join('')+'</div>'
+      + '<form id="checkout-form" novalidate><div class="form-grid">'
+      + FIELDS.map(function(f){
+          var val = esc(saved[f.id] || ''), input;
+          if(f.select) input = '<select id="f-'+f.id+'">'+f.select.map(function(o){ return '<option'+(saved[f.id]===o?' selected':'')+'>'+esc(o)+'</option>'; }).join('')+'</select>';
+          else if(f.area) input = '<textarea id="f-'+f.id+'" rows="2"'+(f.auto?' autocomplete="'+f.auto+'"':'')+'>'+val+'</textarea>';
+          else input = '<input id="f-'+f.id+'" type="'+(f.type||'text')+'" value="'+val+'"'+(f.auto?' autocomplete="'+f.auto+'"':'')+'>';
+          return '<div class="field'+(f.full?' full':'')+'" data-field="'+f.id+'"><label for="f-'+f.id+'">'+esc(f.label)+(f.req?' *':'')+'</label>'+input+'<span class="err"></span></div>';
+        }).join('')
+      + '</div></form>';
+    dFoot.style.display = '';
+    dFoot.innerHTML = summaryRows(t)
+      + '<button class="btn btn-accent wide" data-send>'
+      + '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>'
+      + 'Place order on WhatsApp</button>'
+      + '<p class="sum-note" style="margin:10px 0 0;text-align:center;">This opens WhatsApp with your full order ready to send.</p>';
+  }
+
+  function readForm(){
+    var data = {}, ok = true, firstBad = null;
+    FIELDS.forEach(function(f){
+      var el = document.getElementById('f-'+f.id), box = el.closest('.field'), v = el.value.trim(), msg = '';
+      data[f.id] = v;
+      if(f.req && !v) msg = 'Required';
+      else if(v && f.check){ var r = f.check(v); if(r !== true) msg = r; }
+      box.classList.toggle('invalid', !!msg); box.querySelector('.err').textContent = msg;
+      if(msg){ ok = false; if(!firstBad) firstBad = el; }
+    });
+    if(firstBad) firstBad.focus();
+    return ok ? data : null;
+  }
+
+  function orderId(){
+    var d = new Date(), pad = function(n){ return (n<10?'0':'')+n; };
+    return 'MSM-' + String(d.getFullYear()).slice(2) + pad(d.getMonth()+1) + pad(d.getDate()) + '-' + Math.random().toString(36).slice(2,6).toUpperCase();
+  }
+
+  function buildMessage(c, t, id){
+    var now = new Date();
+    var L = [];
+    L.push('*NEW CRYSTAL ORDER — Mann se Moksha*');
+    L.push('Order ID: ' + id);
+    L.push('Date: ' + now.toLocaleString('en-IN', {day:'2-digit', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'}));
+    L.push('');
+    L.push('*Order items*');
+    t.lines.forEach(function(l, i){
+      L.push((i+1) + '. *' + l.p.name + '* — ' + l.v.label);
+      L.push('    Qty: ' + l.item.q + ' × ' + money(l.v.price) + ' = ' + money(l.total));
+    });
+    L.push('');
+    L.push('Total items: ' + t.count);
+    L.push('Subtotal: ' + money(t.sub));
+    if(t.save) L.push('You save (vs MRP): ' + money(t.save));
+    L.push('Shipping: ' + (t.ship===null ? 'To be confirmed' : (t.ship===0 ? 'Free' : money(t.ship))));
+    L.push('*Total amount: ' + money(t.total) + (t.ship===null ? ' + shipping' : '') + '*');
+    L.push('');
+    L.push('*Customer details*');
+    L.push('Name: ' + c.name);
+    L.push('Phone: ' + c.phone);
+    if(c.email) L.push('Email: ' + c.email);
+    L.push('Address: ' + c.address);
+    L.push('City: ' + c.city + ', ' + c.state + ' — ' + c.pincode);
+    if(c.payment) L.push('Payment preference: ' + c.payment);
+    if(c.notes){ L.push(''); L.push('*Notes:* ' + c.notes); }
+    L.push('');
+    if(SHOP.orderClosing) L.push(SHOP.orderClosing);
+    return L.join('\n');
+  }
+
+  function sendOrder(){
+    var c = readForm(); if(!c) return;
+    var t = totals(); if(!t.lines.length) return;
+    store('msm_customer', c);
+    var id = orderId();
+    var url = ORDER_WA + '?text=' + encodeURIComponent(buildMessage(c, t, id));
+    var w = window.open(url, '_blank');
+    if(!w) location.href = url;
+    renderDone(id, url);
+  }
+
+  function renderDone(id, url){
+    dTitle.textContent = 'Order ready';
+    dBody.innerHTML = '<div class="done"><div class="tick">✓</div><h3>Almost done!</h3>'
+      + '<p>Your order <strong>'+esc(id)+'</strong> has opened in WhatsApp.<br>Please press <strong>send</strong> in WhatsApp so we receive it — we’ll reply to confirm availability, shipping and payment.</p>'
+      + '<a class="btn btn-ghost" href="'+esc(url)+'" target="_blank" rel="noopener" style="padding:12px 20px;font-size:14.5px;">WhatsApp didn’t open? Try again</a></div>';
+    dFoot.innerHTML = '<button class="btn btn-dark wide" data-finish>I’ve sent it — clear my cart</button>'
+      + '<button class="btn btn-ghost wide" data-back style="margin-top:10px;">Back to cart</button>';
+  }
+
+  drawer.addEventListener('click', function(e){
+    if(e.target.closest('[data-checkout]')) renderCheckout();
+    else if(e.target.closest('[data-back]')) renderCart();
+    else if(e.target.closest('[data-send]')) sendOrder();
+    else if(e.target.closest('[data-finish]')){ cart = []; saveCart(); closeAll(); toast('Thank you! We’ll be in touch on WhatsApp soon.'); }
+  });
+  drawer.addEventListener('input', function(e){ var f = e.target.closest('.field'); if(f) f.classList.remove('invalid'); });
+
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-open-cart]')){ openCart(); return; }
+    var d = e.target.closest('[data-details]'); if(d){ openDetails(d.getAttribute('data-details')); return; }
+    if(e.target.closest('[data-close]') || e.target === overlay) closeAll();
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  // open the page from the URL, e.g. yoursite.com/#crystals
+  var startHash = location.hash.slice(1);
+  if(startHash.indexOf('crystals/') === 0){ go('crystals'); openDetails(startHash.slice(9)); }
+  else if(startHash) go(startHash);
 </script>
 </body>
 </html>
