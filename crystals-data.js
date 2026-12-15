@@ -2,8 +2,8 @@
    Edit this with admin.html, then upload the downloaded file in place of this one. */
 window.SHOP_DATA = {
   "version": 2,
-  "savedAt": "2026-12-13T16:48:10.797Z",
-  "updated": "2026-12-13",
+  "savedAt": "2026-12-15T12:28:01.174Z",
+  "updated": "2026-12-15",
   "settings": {
     "whatsapp": "918264356398",
     "currency": "₹",
@@ -20,7 +20,7 @@ window.SHOP_DATA = {
     "shopIntro": "100% natural gemstone bracelets with an authenticity certificate — each one pre-cleansed and Reiki-charged before it reaches you. Add what calls to you, then send your order to us on WhatsApp — we'll confirm availability, shipping and payment there.",
     "homeTitle": "Healing crystal bracelets, 100% natural and Reiki-charged.",
     "featured": [
-      "firoza-clear-quartz",
+      "firoza",
       "pyrite",
       "amethyst",
       "rose-quartz"
@@ -90,12 +90,12 @@ window.SHOP_DATA = {
       "zodiac": "",
       "element": "",
       "use": "Wear it daily, especially when travelling or speaking in public. When not worn, keep it in its pouch near your workspace or main entrance.",
-      "img": "assets/crystals/firoza-clear-quartz.jpg",
+      "img": "assets/crystals/firoza.jpg",
       "inStock": true,
       "hidden": false,
-      "id": "firoza-clear-quartz",
-      "name": "Firoza + Clear Quartz",
-      "sub": "Celestial Truth & Amplified Protection Duo Bracelet",
+      "id": "firoza",
+      "name": "Firoza",
+      "sub": "Celestial Truth & Sacred Protection Bracelet",
       "tags": [
         "bracelets",
         "protection",
@@ -106,16 +106,16 @@ window.SHOP_DATA = {
         "#6CC3C6",
         "#2E8A92"
       ],
-      "chakra": "Throat, Crown",
-      "positioning": "Flagship collector combination — natural sky-blue Iranian (Persian) Firoza beads paired with optical Clear Quartz accents.",
-      "desc": "Our signature bracelet unites authentic sky-blue Iranian (Persian) Firoza (Turquoise) with Optical Clear Quartz beads for continuous throat-to-crown alignment. Revered as a sacred stone of wisdom, travel protection, and authentic self-expression, Firoza soothes the Throat Chakra while Clear Quartz amplifies its protective, truth-awakening vibrations on your wrist.",
+      "chakra": "Throat",
+      "positioning": "Flagship collector bracelet — natural sky-blue Iranian (Persian) Firoza (Turquoise) beads for truth, calm and protection.",
+      "desc": "Our signature bracelet is strung with authentic sky-blue Iranian (Persian) Firoza (Turquoise) beads. Revered as a sacred stone of wisdom, travel protection, and authentic self-expression, Firoza soothes the Throat Chakra and keeps its calming, truth-awakening energy close on your wrist.",
       "benefits": [
         "Unlocks authentic communication, persuasive speech, and Throat Chakra clarity",
         "Offers sacred protection during daily commutes, travel, and public speaking",
-        "Clear Quartz beads continuously magnify Firoza’s calming, fortune-attracting energy"
+        "Carries a calming, fortune-attracting energy through your day"
       ],
-      "specs": "8 mm natural sky-blue Iranian (Persian) Firoza & optical Clear Quartz beads • Heavy-duty stretch cord • Fits wrists 6.5\"–7.5\" (custom sizing available — mention your wrist size in the order notes)",
-      "seo": "Buy natural Iranian (Persian) Firoza & Clear Quartz Bracelet online in India with authenticity certificate. For Throat Chakra expression, peace and protection.",
+      "specs": "8 mm natural sky-blue Iranian (Persian) Firoza (Turquoise) beads • Heavy-duty stretch cord • Fits wrists 6.5\"–7.5\" (custom sizing available — mention your wrist size in the order notes)",
+      "seo": "Buy natural Iranian (Persian) Firoza (Turquoise) Bracelet online in India with authenticity certificate. For Throat Chakra expression, peace and protection.",
       "variants": [
         {
           "label": "8 mm beads",
@@ -417,7 +417,7 @@ window.SHOP_DATA = {
       "zodiac": "",
       "element": "",
       "use": "Wear close to the heart side (left wrist). When not worn, keep it in your bedroom, ideally the south-west (relationship) corner.",
-      "img": "",
+      "img": "assets/crystals/rose-quartz.jpg",
       "inStock": true,
       "hidden": false,
       "id": "rose-quartz",
